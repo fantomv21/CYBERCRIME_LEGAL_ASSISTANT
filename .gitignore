@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Vector DBs
+chroma_db/
+cyber_crime_db/
+*.sqlite3
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local Tools
+backend/ffmpeg_tool/
